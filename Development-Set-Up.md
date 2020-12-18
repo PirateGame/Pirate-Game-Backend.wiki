@@ -11,7 +11,7 @@ Welcome to "How to set up **Pirate-Game-Online** for Dummies"
 `python -m venv environment`
 
 4. Activate this environment with
-`.\environment\Scripts\activate.bat`
+`.\environment\Scripts\activate.bat`. If you have problems with this, run `Set-ExecutionPolicy RemoteSigned` in PowerShell as Administrator.
 
 6. If you are using VS Code, which you probably are, you can select the python environment within VSCode itself.
 There is a selector on the bottom right hand side, where you can select Python and then you should be able to select the python environment you just created with the python environment selector on the bottom left.
