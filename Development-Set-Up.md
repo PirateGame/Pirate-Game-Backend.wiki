@@ -8,7 +8,7 @@ Welcome to "How to set up **Pirate-Game-Online** for Dummies"
 4. **Activate this environment** with
 `pirate-game-online\Scripts\activate.bat`
 5. **Install Dependencies** with
-`pip install dependcies.txt`
+`pip install dependencies.txt`
 6. **Run the Flask app** with `python app.py`
 7. Have fun!
   
