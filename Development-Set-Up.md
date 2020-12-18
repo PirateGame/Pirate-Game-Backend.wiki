@@ -1,20 +1,27 @@
 Welcome to "How to set up **Pirate-Game-Online** for Dummies"
 
-# How To Set Up Locally
-1. **Make sure you have Python and Pip set up and installed with the latest versions (If you don't it's very easy, please google it)**
-2. **Clone the repo locally** (Whatever method you want, GitHub Desktop is nice and easy)
-3. **Create a new virtual environment** (pirate-game-online) with the following command by running it in the cloned repo folder
+**### How To Set Up Locally ###**
+***
+
+1. Make sure you have Python and Pip set up and installed with the latest versions (If you don't it's very easy, please google it)
+
+2. Clone the repo locally (Whatever method you want, GitHub Desktop is nice and easy)
+
+3. Create a new virtual environment (pirate-game-online) with the following command by running it in the cloned repo folder
 `python -m venv environment`
-4. **Activate this environment** with
+
+4. Activate this environment with
 `.\environment\Scripts\activate.bat`
+
 6. If you are using VS Code, which you probably are, you can select the python environment within VSCode itself.
 There is a selector on the bottom right hand side, where you can select Python and then you should be able to select the python environment you just created with the python environment selector on the bottom left.
-5. **Install Dependencies** with
-`pip install -r requirements.txt`
-6. **Run the Flask app** with `python app.py`
-7. Have fun!
-  
-  
-  
 
+5. Install Dependencies with
+`pip install -r requirements.txt`
+
+6. Run the Flask app with `python app.py`
+
+7. Have fun!
+ 
 Written by Thomas Wood (@ThomasAWood) and Jamie Edwards (@portaljumper007)
+***
