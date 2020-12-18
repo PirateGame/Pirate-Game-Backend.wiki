@@ -1,6 +1,6 @@
 Welcome to "How to set up **Pirate-Game-Online** for Dummies"
-
 **### How To Set Up Locally ###**
+
 ***
 
 1. Make sure you have Python and Pip set up and installed with the latest versions (If you don't it's very easy, please google it)
@@ -22,6 +22,7 @@ There is a selector on the bottom right hand side, where you can select Python a
 6. Run the Flask app with `python app.py`
 
 7. Have fun!
+
+***
  
 Written by Thomas Wood (@ThomasAWood) and Jamie Edwards (@portaljumper007)
-***
