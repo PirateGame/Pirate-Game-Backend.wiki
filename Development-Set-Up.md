@@ -14,7 +14,8 @@ Welcome to "How to set up **Pirate-Game-Online** for Dummies"
 
 3. Create a new virtual environment (pirate-game-online) with the following command by running it in the cloned repo folder
 `python -m venv environment`
-If this doesn't work, try typing Python into the PowerShell terminal and installing it that way, then try this step again.
+If this doesn't work because it can't find Python, try typing Python into the PowerShell terminal and installing it that way, then try this step again.
+If it says error, permission denied accessing Python, then try reopening VS Code as Administrator and repeat this step.
 
 ***
 
