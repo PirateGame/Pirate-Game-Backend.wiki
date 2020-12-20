@@ -32,7 +32,7 @@ There is a selector on the bottom right hand side, where you can select Python a
 
 ***
 
-7. Run the Flask app with `python app.py`
+7. Run the Flask app with `python app.py` #WORK IN PROGRESS, THIS MAY NOT WORK DUE TO RESTRUCTURING.
 
 ***
 
