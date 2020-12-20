@@ -3,7 +3,9 @@ Welcome to "How to set up **Pirate-Game-Online** for Dummies"
 
 ***
 
-1. Make sure you have Python and Pip set up and installed with the latest versions (If you don't it's very easy, please google it)
+1. Install Python with the following link, make sure you check INSTALL TO PATH when prompted on the installer. https://www.python.org/ftp/python/3.8.5/python-3.8.5-amd64.exe
+(other links for different systems...)
+https://www.python.org/downloads/release/python-385/
 
 2. Clone the repo locally (Whatever method you want, GitHub Desktop is nice and easy)
 
