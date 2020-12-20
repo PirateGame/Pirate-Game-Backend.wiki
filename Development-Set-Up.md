@@ -6,23 +6,37 @@ Welcome to "How to set up **Pirate-Game-Online** for Dummies"
 1. Install Python with the following link, make sure you check INSTALL TO PATH when prompted on the installer. https://www.python.org/ftp/python/3.8.5/python-3.8.5-amd64.exe
 (other links for different systems...) https://www.python.org/downloads/release/python-385/
 
+***
+
 2. Clone the repo locally (Whatever method you want, GitHub Desktop is nice and easy)
+
+***
 
 3. Create a new virtual environment (pirate-game-online) with the following command by running it in the cloned repo folder
 `python -m venv environment`
 
+***
+
 4. Activate this environment with
 `.\environment\Scripts\activate.bat`. If you have problems with this, run `Set-ExecutionPolicy RemoteSigned` in PowerShell as Administrator.
 
-6. If you are using VS Code, which you probably are, you can select the python environment within VSCode itself.
+***
+
+5. If you are using VS Code, which you probably are, you can select the python environment within VSCode itself.
 There is a selector on the bottom right hand side, where you can select Python and then you should be able to select the python environment you just created with the python environment selector on the bottom left.
 
-5. Install Dependencies with
+***
+
+6. Install Dependencies with
 `pip install -r requirements.txt`
 
-6. Run the Flask app with `python app.py`
+***
 
-7. Have fun!
+7. Run the Flask app with `python app.py`
+
+***
+
+8. Have fun!
 
 ***
  
