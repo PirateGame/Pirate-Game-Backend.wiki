@@ -3,8 +3,8 @@ Welcome to "How to set up **Pirate-Game-Online** for Dummies"
 
 ***
 
-1. Install Python with the following link, make sure you check INSTALL TO PATH when prompted on the installer. https://www.python.org/ftp/python/3.8.5/python-3.8.5-amd64.exe
-(other links for different systems...) https://www.python.org/downloads/release/python-385/
+1. Install Python with the following link, make sure you check INSTALL TO PATH when prompted on the installer. https://www.python.org/ftp/python/3.9.1/python-3.9.1-amd64.exe
+(other links for different systems...) https://www.python.org/downloads/release/python-391/
 
 ***
 
